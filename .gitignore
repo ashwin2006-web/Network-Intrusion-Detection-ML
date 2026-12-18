@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+dataset/
+*.csv
+*.pkl
+*.joblib
+outputs/
+models/
+.DS_Store
+Thumbs.db
